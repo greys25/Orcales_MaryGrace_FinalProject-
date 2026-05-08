@@ -20,4 +20,10 @@ This is a python-based application for keeping track of tasks; allows users to a
 1. Install python
 2. Run the program
 
+## CLI-Python Application Screenshot
+
 ![To-DO List App Preview](image/CLI-example.png)
+
+## YouTube Link
+
+👉 [Grace's To-Do List Video Demo](https://youtu.be/rMgaKw9zpfk?feature=shared))
