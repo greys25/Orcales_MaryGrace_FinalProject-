@@ -30,8 +30,11 @@ def main():
 
         elif choice == "4":
             todo.view_tasks()
-            num = int(input("Task number to delete: "))
-            todo.delete_task(num)
+            try:
+                num = int(input("Task number to delete: "))
+                todo.delete_task(num)
+            except ValueError:
+                print("Engkk: Please try again!")
 
         elif choice == "5":
             print("Byebye💙!")

@@ -1,28 +1,23 @@
-# Orcales_MaryGrace_FinalProject-
--Project Title
+# Grace's To-Do List Application
 
-Grace's To-Do List CLI Application
+## Project Description
+This is a python-based application for keeping track of tasks; allows users to add/view/edit/delete tasks on their to-do list. All task data is saved as JSON for easy storing and retrieving.
 
--Description
+## Features
+- Add new tasks
+- View all tasks
+- Mark tasks as completed
+- Delete tasks
+- Save tasks using JSON storage
 
-This allows users to manage their daily tasks by adding, marking as completed, and deleting their tasks. The system stores data using a JSON file to ensure persistence.
+## Technologies Used
+- Python
+- JSON
+- GitHub Codespaces
 
--Features
+## Installation
 
-1.Add new tasks
+1. Install python
+2. Run the program
 
-2.View all tasks
-
-3.Mark tasks as completed
-
-4.Delete tasks
-
-5.Data persistence using JSON file
-
--Installation Setup
-
-Make sure Python is installed
-Clone or download repository
-Navigate the project folder
-Run the program
-
+![To-DO List App Preview](image/CLI-example.png)
